@@ -1,8 +1,8 @@
-# Device Check — [Your Name]
+# Device Check — [Afrah Alsnaid]
 
 **Program:** AI.SPIRE Pre-Work
-**Date completed:** [YYYY-MM-DD]
-**GitHub username:** [your-github-username]
+**Date completed:** [2025-2-23]
+**GitHub username:** [afrah24ali]
 
 ---
 
@@ -10,13 +10,13 @@
 
 | Specification | Your value |
 |---------------|------------|
-| Operating System | (e.g., Windows 11 22H2, macOS 14.4, Ubuntu 22.04) |
-| OS Build / Version | |
-| RAM | (e.g., 16 GB) |
-| CPU Model | (e.g., Intel Core i7-12700H, Apple M2) |
-| CPU Cores | |
-| Free Disk Space | (e.g., 45 GB free) |
-| Internet Speed (Download) | (from speedtest.net — Mbps) |
+| Operating System | ( Windows 11 pro 10.0.26100 N/A Build 26100) |
+|  Multiprocessor Free,26100.4946 || os build / Version ||  26100 |
+| RAM | (16,088 MB|| GB) |
+| CPU Model | (Intel(R) Wi-Fi 6E AX211 160MHz) |
+| CPU Cores | 1 Processor(s) Installed |
+| Free Disk Space | (252 GB free of 475 GB) |
+| Internet Speed (Download,37.42 ) | (Uploade 200.38 )(from speedtest.net — Mbps) |
 
 ---
 
