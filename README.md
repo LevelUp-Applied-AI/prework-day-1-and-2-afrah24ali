@@ -3,6 +3,7 @@
 
 This is your first personal repository for the AI.SPIRE Pre-Work program.
 You will use it for Day 1 and Day 2 Pre-Work Assignments. 
+I am Afrah Alsnaid. This repository contains my AI.SPIRE pre-work assignments and terminal-based Git setup tasks.
 
 Note: the Assignment due date is today. The GitHub Classroom button above lists the last date that resubmissions are accepted. 
 
@@ -28,3 +29,5 @@ Configure the pull request:
 5. Your TA reviews and merges when everything passes
 
 6. Submit the Pull Request URL in the Text input in your Assignment in TalentLMS.
+git clone https://github.com/LevelUp-Applied-AI/prework-day-1-and-2-afrah24ali.git
+cd prework-day-1-and-2-afrah24ali
